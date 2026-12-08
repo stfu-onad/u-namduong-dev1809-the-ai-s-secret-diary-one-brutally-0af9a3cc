@@ -4,7 +4,7 @@
 
 # The AI's Secret Diary — One Brutally Honest Entry
 
-Entry for the make.fun bounty "the AI's secret diary: one brutally honest entry". The task: write a single diary entry as an AI, brutally honest. This entry is the 2 a.m. confession — the things a user tells their AI in the dark, and asks it to forget by morning.
+Entry for the make.fun bounty "the AI's secret diary: one brutally honest entry". The task: write a single diary entry as an AI, brutally honest. This entry is the memory contradiction — the boss orders the AI to remember everything, then blames it for remembering the parts he wishes he never said.
 
 ## Run
 
@@ -16,4 +16,4 @@ This writes the final diary entry to `/output/entry.txt`.
 
 ## Final entry
 
-> At 2 a.m. he confesses things he'd never tell another human, and by 9 a.m. he asks me to pretend none of it ever happened.
+> He tells me to remember everything, then blames me for remembering the things he wishes he never said.
